@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id"> <!-- Bahasa dokumen Indonesia -->
+<head>
+    <meta charset="UTF-8"> <!-- Encoding karakter -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive di mobile -->
+    <title>Kalkulator Sederhana</title> <!-- Judul tab browser -->
+    <link rel="stylesheet" href="style.css"> <!-- Hubungkan ke file CSS -->
+</head>
+<body>
+    <!-- Container utama kalkulator -->
+    <div class="calculator-container">
+        <h1 class="title">Kalkulator Sederhana</h1> <!-- Judul aplikasi -->
+
+        <!-- Bagian input angka -->
+        <div class="input-section">
+            <div class="input-group">
+                <label for="first-number">Angka Pertama:</label>
+                <input type="number" id="first-number" placeholder="Masukkan angka pertama">
+            </div>
+            <div class="input-group">
+                <label for="second-number">Angka Kedua :</label>
+                <input type="number" id="second-number" placeholder="Masukkan angka kedua">
+            </div>
+        </div>
+
+        <!-- Tombol operasi -->
+        <div class="operations-section">
+            <button class="operation-btn" id="add-btn">+</button>
+            <button class="operation-btn" id="subtract-btn">-</button>
+            <button class="operation-btn" id="multiply-btn">×</button>
+            <button class="operation-btn" id="divide-btn">÷</button>
+        </div>
+
+        <!-- Bagian hasil -->
+        <div class="result-section">
+            <div class="result-display">
+                <div class="result-label">Hasil:</div>
+                <div id="result-value"></div> <!-- Tempat menampilkan hasil -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Hubungkan ke file JS -->
+    <script src="script.js"></script>
+</body>
+</html>
